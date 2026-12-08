@@ -1,0 +1,16 @@
+{
+  "titre": "Sac à main Louis Vuitton marron à monogramme",
+  "categorie": "Mode > Sacs à main",
+  "etat": "Très bon",
+  "marque": "Louis Vuitton",
+  "couleur": "Marron",
+  "prix_conseille": null,
+  "description": "Sac à main marron en toile monogrammée « LV », avec poignées et bandoulière en cuir beige et finitions dorées. La photo, prise de face sur un présentoir, montre l'extérieur du sac ; l'intérieur, le fond et le dos ne sont pas visibles. Le modèle exact n'est pas lisible sur la photo (le nom du fichier évoque « Speedy 30 », à vérifier).",
+  "points_a_verifier": [
+    "Authenticité non vérifiable sur une photo (pièce à dater, contrôles en main, facturation) — à vérifier.",
+    "Modèle exact non lisible sur la photo (le nom du fichier évoque « Speedy 30 ») et dimensions non confirmables, à vérifier.",
+    "Seule la face avant est photographiée : état de l'intérieur, du fond, des angles et des fermetures non confirmé.",
+    "Aucune référence de prix dans le catalogue pour la catégorie « Mode > Sacs à main » : prix conseillé non calculé (null), à fixer avant mise en vente."
+  ],
+  "confiance": 0.6
+}

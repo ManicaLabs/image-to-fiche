@@ -1,0 +1,33 @@
+{
+  "boutique": "Atelier Seconde Main (fictive)",
+  "categories": [
+    "Informatique > Périphériques",
+    "Informatique > Accessoires",
+    "Image & Son > Casques et écouteurs",
+    "Image & Son > Enceintes",
+    "Maison > Luminaires",
+    "Maison > Arts de la table",
+    "Bureau > Fournitures",
+    "Informatique > Smartphones",
+    "Jeux vidéo > Consoles",
+    "Mode > Sacs à main"
+  ],
+  "etats": {
+    "Neuf": "jamais utilisé, emballage d'origine",
+    "Très bon": "aucune trace visible, complet",
+    "Bon": "traces légères (rayures fines), fonctionne parfaitement",
+    "Correct": "traces visibles ou accessoire manquant, fonctionne",
+    "Pour pièces": "ne fonctionne pas ou incomplet"
+  },
+  "champs_obligatoires": ["titre", "categorie", "etat", "marque", "couleur", "prix_conseille", "description", "points_a_verifier", "confiance"],
+  "prix_reference": [
+    {"categorie": "Informatique > Périphériques", "neuf_moyen": 60, "coef": {"Très bon": 0.55, "Bon": 0.45, "Correct": 0.3}},
+    {"categorie": "Image & Son > Casques et écouteurs", "neuf_moyen": 90, "coef": {"Très bon": 0.5, "Bon": 0.4, "Correct": 0.25}},
+    {"categorie": "Maison > Luminaires", "neuf_moyen": 45, "coef": {"Très bon": 0.5, "Bon": 0.4, "Correct": 0.25}},
+    {"categorie": "Maison > Arts de la table", "neuf_moyen": 12, "coef": {"Très bon": 0.5, "Bon": 0.35, "Correct": 0.2}}
+  ],
+  "regles_apprises": [
+    {"id": "R1", "regle": "Ne jamais inventer une référence ou un modèle exact : si illisible sur la photo, écrire « à vérifier ».", "source": "règle de départ"},
+    {"id": "R2", "regle": "Si la marque n'est pas lisible, marque = « Sans marque visible » et confiance plafonnée à 0,6.", "source": "règle de départ"}
+  ]
+}

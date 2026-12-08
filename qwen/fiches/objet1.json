@@ -1,0 +1,16 @@
+{
+  "titre": "Smartphone Xiaomi 17 Ultra noir",
+  "categorie": "Informatique > Smartphones",
+  "etat": "Très bon",
+  "marque": "Xiaomi",
+  "couleur": "Noir",
+  "prix_conseille": null,
+  "description": "Smartphone Xiaomi 17 Ultra avec optiques Leica, boîtier noir et grand module caméra circulaire cerclé de rouge au dos. L'écran affiche le logo Xiaomi, la mention « conçu avec Leica » et l'interface HyperOS. La photo est un visuel officiel de face et de dos, sans l'emballage ni les accessoires de l'exemplaire vendu.",
+  "points_a_verifier": [
+    "Capacité de stockage non visible sur la photo (le nom du fichier évoque « 512 Go », à confirmer).",
+    "La photo semble être un visuel marketing officiel (rendu) plutôt que la photo de l'exemplaire réellement vendu : état réel, authenticité et complétude (boîte, accessoires) à confirmer.",
+    "Fonctionnement (écran, appareils photo, connectivité, batterie) non vérifiable sur une image fixe.",
+    "Aucune référence de prix dans le catalogue pour la catégorie « Informatique > Smartphones » : prix conseillé non calculé (null), à fixer avant mise en vente."
+  ],
+  "confiance": 0.6
+}

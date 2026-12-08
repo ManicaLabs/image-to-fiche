@@ -1,0 +1,15 @@
+{
+  "titre": "Console Sony PS4 noire avec deux manettes",
+  "categorie": "Jeux vidéo > Consoles",
+  "etat": "Très bon",
+  "marque": "Sony",
+  "couleur": "Noir",
+  "prix_conseille": null,
+  "description": "Console Sony PS4 noire accompagnée de deux manettes noires, présentées sur fond blanc. Les inscriptions « SONY » et « PS4 » sont lisibles sur la console. Il s'agit d'une photo de type catalogue, sans boîte ni câbles : la capacité de stockage et l'état réel de l'exemplaire sont à confirmer.",
+  "points_a_verifier": [
+    "Capacité de stockage (500 Go selon le nom du fichier) non visible sur la photo, à confirmer.",
+    "Photo de présentation sur fond blanc plutôt que photo de l'exemplaire réel : état réel, complétude (câble d'alimentation, USB, HDMI) et bon fonctionnement à confirmer.",
+    "Aucune référence de prix dans le catalogue pour la catégorie « Jeux vidéo > Consoles » : prix conseillé non calculé (null), à fixer avant mise en vente."
+  ],
+  "confiance": 0.7
+}
